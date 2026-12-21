@@ -35,6 +35,10 @@
 
 ## Fiscalidad y Facturación
 
+### Ceuta
+
+- [Ceuta Hub Tecnológico](https://github.com/oastce/tributosceuta-overview) [![Stars](https://img.shields.io/github/stars/oastce/tributosceuta-overview?style=flat-square&label=%E2%AD%90)](https://github.com/oastce/tributosceuta-overview/stargazers) [![Last Commit](https://img.shields.io/github/last-commit/oastce/tributosceuta-overview?style=flat-square)](https://github.com/oastce/tributosceuta-overview/commits/main) [![Language](https://img.shields.io/github/languages/top/oastce/tributosceuta-overview?style=flat-square)](https://github.com/oastce/tributosceuta-overview) [![License](https://img.shields.io/github/license/oastce/tributosceuta-overview?style=flat-square)](https://github.com/oastce/tributosceuta-overview/blob/main/LICENSE) [![Ceuta](https://img.shields.io/badge/Ceuta-000000?style=flat-square)](https://www.ceuta.es/) - Calculadora interactiva del Organismo Autónomo de Servicios Tributarios de Ceuta que compara el IPSI y el IVA según la facturación anual.
+
 ### Ceuta y Melilla
 
 - [pyverifactu](https://github.com/tonibagur/pyverifactu) [![Stars](https://img.shields.io/github/stars/tonibagur/pyverifactu?style=flat-square&label=%E2%AD%90)](https://github.com/tonibagur/pyverifactu/stargazers) [![Last Commit](https://img.shields.io/github/last-commit/tonibagur/pyverifactu?style=flat-square)](https://github.com/tonibagur/pyverifactu/commits/main) [![Language](https://img.shields.io/github/languages/top/tonibagur/pyverifactu?style=flat-square)](https://github.com/tonibagur/pyverifactu) [![License](https://img.shields.io/github/license/tonibagur/pyverifactu?style=flat-square)](https://github.com/tonibagur/pyverifactu/blob/main/LICENSE) [![CeutMel](https://img.shields.io/badge/CeutMel-000000?style=flat-square)](https://www.ceuta.es/) - Implementación en Python del sistema Verifactu de la AEAT que incluye el tipo impositivo IPSI específico de Ceuta y Melilla.
