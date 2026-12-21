@@ -14,6 +14,7 @@ Repos que fueron retirados de la lista porque fueron archivados, deprecados o ya
 
 - [ccoo-segpriv-melilla](https://github.com/fitypaidito/ccoo-segpriv-melilla) - App de la Sección Sindical de Seguridad Privada de CCOO Hábitat Melilla. El repositorio no tiene ningún commit en la rama principal.
 - [ceuta-coliving](https://github.com/omaryanati/ceuta-coliving) - Plataforma de vivienda compartida en Ceuta. Sin commits en la rama principal desde 2025-06.
+- [Ceuta Hub Tecnológico](https://github.com/oastce/tributosceuta-overview) - Calculadora comparativa de IPSI e IVA. Sin estrellas y sin dominio verificado en GitHub para aplicar la excepción de organismo oficial.
 - [electoral-systems](https://github.com/ATL64/electoral-systems) - Análisis de sistemas electorales con Ceuta y Melilla como circunscripciones. Sin commits en la rama principal desde 2023-12.
 - [esiosdata](https://github.com/azogue/esiosdata) - Scraper de datos de ESIOS con simulador PVPC que incluye la zona fiscal IPSI. Sin commits en la rama principal desde 2017-05.
 - [l10n-spain](https://github.com/OCA/l10n-spain) - Localización española de Odoo. Es un proyecto para toda España, no específico de Ceuta y Melilla. Ya listado en awesome-spain.
